@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puppy Lovers Page</title>
+    <style>
+        /* Reset default browser margins and paddings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f4f4f6;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Header styling */
+        .header {
+            background-color: #0b4f89;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .header h1 {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* Banner image */
+        .banner img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Three-column section (puppy | missing box | puppy) */
+        .puppy-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .puppy-img {
+            width: 310px;
+            height: 310px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .missing-box {
+            background-color: #E94E5F;
+            width: 310px;
+            height: 310px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .missing-box p {
+            font-size: 42px;
+            font-weight: bold;
+            color: black;
+            line-height: 1.3;
+            margin: 0;
+        }
+
+        /* More Puppies heading */
+        .more-heading {
+            text-align: center;
+            margin: 50px 0 30px;
+        }
+
+        .more-heading h2 {
+            font-size: 48px;
+            font-weight: bold;
+            color: black;
+            margin: 0;
+        }
+
+        /* Two-column section for bottom puppies */
+        .bottom-puppies {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            margin: 30px 0 60px;
+            flex-wrap: wrap;
+        }
+
+        .bottom-puppy-img {
+            width: 445px;
+            height: 535px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Footer styling */
+        .footer {
+            background-color: #0b4f89;
+            text-align: center;
+            padding: 100px 0;
+        }
+
+        .footer p {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .bottom-puppy-img {
+                width: 350px;
+                height: 420px;
+            }
+            .bottom-puppies {
+                gap: 50px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .puppy-img, .missing-box {
+                width: 250px;
+                height: 250px;
+            }
+            .missing-box p {
+                font-size: 32px;
+            }
+            .bottom-puppy-img {
+                width: 280px;
+                height: 336px;
+            }
+            .bottom-puppies {
+                gap: 30px;
+            }
+            .header h1, .more-heading h2, .footer p {
+                font-size: 36px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .puppy-row {
+                gap: 15px;
+            }
+            .puppy-img, .missing-box {
+                width: 180px;
+                height: 180px;
+            }
+            .missing-box p {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header section -->
+    <div class="header">
+        <h1>Puppy lovers page</h1>
+    </div>
+
+    <!-- Banner image section -->
+    <div class="banner">
+        <img src="image/imageE.jpg" alt="Puppies in basket">
+    </div>
+
+    <!-- Three-column section -->
+    <div class="puppy-row">
+        <img src="image/imageD.jpg" alt="White puppy" class="puppy-img">
+        
+        <div class="missing-box">
+            <p>Puppy<br>missing<br>here!!</p>
+        </div>
+        
+        <img src="image/imageC.jpg" alt="Black puppy" class="puppy-img">
+    </div>
+
+    <!-- More Puppies heading -->
+    <div class="more-heading">
+        <h2>More Puppies</h2>
+    </div>
+
+    <!-- Two-column images -->
+    <div class="bottom-puppies">
+        <img src="image/imageF.jpg" alt="Brown puppy" class="bottom-puppy-img">
+        <img src="image/puppy4.jpg" alt="White dog" class="bottom-puppy-img">
+    </div>
+
+    <!-- Footer section -->
+    <div class="footer">
+        <p>Developed by: Nahom Desalegne</p>
+    </div>
+
+</body>
+</html>
